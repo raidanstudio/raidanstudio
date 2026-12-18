@@ -2,13 +2,15 @@
 
 <div dir="rtl">
 
-أنا ريدان أمين، أعمل في هندسة البرمجيات والذكاء الاصطناعي والإنتاج المرئي في اليمن.  
-أكتب القصص وأطوّر أدوات تساعدني على تحويل النص إلى مشاهد ورسوم متحركة.  
-أهتم باللغة العربية ولهجات اليمن، وبأن يستطيع المبدع العمل بلغته من أول مسوّدة إلى آخر لقطة.
+أنا ريدان أمين، كاتب وصانع أفلام ومطوّر برمجيات من اليمن. أكتب للرسوم المتحركة، وأطوّر أدوات تساعد صنّاع الأفلام والصحفيين على استخدام الذكاء الاصطناعي بالعربية.
+
+أقرب المشاريع إليّ هي التي أحتاجها في عملي. أحيانًا أبدأ يومي بكتابة مشهد، وأنهيه بكتابة أداة تساعدني على تنفيذه.
 
 </div>
 
-I’m **Raidan Ameen**, a software developer and visual storyteller based in Yemen. I build tools that take a story from script to animation, with a focus on Arabic and the voices of Yemen.
+I’m **Raidan Ameen**, a Yemeni writer, filmmaker and software developer. I write for animation and build AI tools for filmmakers and journalists who work in Arabic.
+
+My favorite projects grow out of my own work. Some days I start by writing a scene and end up writing code to bring it to life.
 
 **[نبذة عني · Full portfolio](https://github.com/raidanstudio/RaidanAmeen)** · [LinkedIn](https://www.linkedin.com/in/raidan-ameen/) · [IMDb](https://www.imdb.com/name/nm9073821/) · [YouTube](https://www.youtube.com/@raidan-ye) · [GitHub](https://github.com/raidanstudio/)
 
