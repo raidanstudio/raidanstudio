@@ -16,6 +16,7 @@ I’m **Raidan Ameen**, a software developer and visual storyteller based in Yem
 
 | Project · المشروع | العربية | English |
 |---|---|---|
+| [nodetool](https://github.com/raidanstudio/nodetool) · [nodetool-ai/nodetool](https://github.com/nodetool-ai/nodetool) | أعمل على تعريب الواجهة ودليل استخدام أدوات صناعة الأفلام. | I’m translating the interface and the filmmaking tools guide into Arabic in my fork of NodeTool. |
 | [RaidanFlow](https://github.com/raidanstudio/RaidanFlow) | يربط Google Flow بالمحادثة عبر MCP لإنشاء الصور وتحويلها إلى مقاطع فيديو ومتابعة النتائج. | Connects Google Flow to chat through MCP to create images, animate them and track results. |
 | [YemenJPT-AI-Skills](https://github.com/YemenJPT/YemenJPT-AI-Skills) | مكتبة مهارات تتيح لوكلاء الذكاء الاصطناعي مساعدة الصحفيين اليمنيين في مهامهم اليومية. | A library of AI agent skills for everyday reporting tasks in Yemeni newsrooms. |
 | [YemenJPT-OSINT](https://github.com/YemenJPT/YemenJPT-OSINT) | يوثّق RaidanPro، وهو نموذج مبني على Qwen3-4B لتحليل المعلومات المتاحة علنًا. | Documents RaidanPro, a Qwen3-4B derivative for analyzing publicly available information. |
