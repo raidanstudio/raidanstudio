@@ -63,32 +63,6 @@ These descriptions summarize intended uses. LoRA adapters require a compatible b
 
 </details>
 
-<details>
-<summary><strong>مستودعات متفرعة · Forks and upstream projects (14)</strong></summary>
-
-الروابط في العمود الأول تقود إلى النسخة المتفرعة ثم المشروع الأصلي. الأوصاف تشرح وظيفة المشروع، وأذكر مساهمتي حين تكون موثّقة.
-
-Each row links to my fork and then its upstream project. Descriptions cover the upstream software, with my own work identified where documented.
-
-| Fork · النسخة / Upstream · الأصل | العربية | English |
-|---|---|---|
-| [nodetool](https://github.com/raidanstudio/nodetool) · [nodetool-ai/nodetool](https://github.com/nodetool-ai/nodetool) | أعمل على تعريب الواجهة ودليل استخدام أدوات صناعة الأفلام. | I work on the Arabic interface and documentation for this filmmaking toolkit. |
-| [QISAH](https://github.com/raidanstudio/QISAH) · [openstory-so/openstory](https://github.com/openstory-so/openstory) | يحوّل السيناريو إلى مشاهد مع الحفاظ على اتساق الشخصيات والأصوات. | Turns scripts into scenes with consistent characters and voices. |
-| [open-design](https://github.com/raidanstudio/open-design) · [nexu-io/open-design](https://github.com/nexu-io/open-design) | مساحة عمل تعاونية لتصميم الواجهات والنماذج الأولية بمساعدة الذكاء الاصطناعي. | A collaborative workspace for AI-assisted interface design and prototyping. |
-| [open-design-agent-plugins](https://github.com/raidanstudio/open-design-agent-plugins) · [nexu-io/open-design-agent-plugins](https://github.com/nexu-io/open-design-agent-plugins) | يوزّع إضافات OpenDesign على وكلاء البرمجة مثل Codex. | Distributes OpenDesign plugins for coding agents such as Codex. |
-| [openmotion](https://github.com/raidanstudio/openmotion) · [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | يحوّل فيديو مرجعيًا إلى رسوم متحركة قابلة للتحرير. | Turns a reference video into editable motion graphics. |
-| [motion-anything](https://github.com/raidanstudio/motion-anything) · [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) | ينشئ حركة انطلاقًا من وصف نصي داخل المحادثة. | Creates animations from conversational descriptions of motion. |
-| [hyperframes](https://github.com/raidanstudio/hyperframes) · [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | يتيح لوكلاء البرمجة مونتاج اللقطات وإنشاء مقاطع جديدة. | Lets coding agents edit existing footage and create videos. |
-| [Sana](https://github.com/raidanstudio/Sana) · [NVlabs/Sana](https://github.com/NVlabs/Sana) | مجموعة نماذج وأدوات لتدريب وتشغيل مولدات الصور والفيديو. | Models and tools for training and running image and video generators. |
-| [Vibe3DScene](https://github.com/raidanstudio/Vibe3DScene) · [3DSceneAgent/Vibe3DScene](https://github.com/3DSceneAgent/Vibe3DScene) | يبني مشاهد ثلاثية الأبعاد من وصف مكتوب. | Builds 3D scenes from written descriptions. |
-| [vork](https://github.com/raidanstudio/vork) · [voyager-so/vork](https://github.com/voyager-so/vork) | محرّك لوكلاء الذكاء الاصطناعي لتصيير المشاهد والمؤثرات والرسوم المتحركة. | A rendering engine for AI agents working with 3D, visual effects and motion graphics. |
-| [mcp-for-blender](https://github.com/raidanstudio/mcp-for-blender) · [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | يربط نماذج اللغة ببرنامج Blender للتحكم بالمشهد عبر MCP. | Connects language models to Blender for scene control via MCP. |
-| [dsh-blender-plugin](https://github.com/raidanstudio/dsh-blender-plugin) · [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | يوصل DSH ببرنامج Blender لإدارة زوايا العرض ومهام التنفيذ والتراجع عن التغييرات. | Links DSH to Blender for viewport control, job management and rollback. |
-| [KrillinAIGateway](https://github.com/raidanstudio/KrillinAIGateway) · [krillinai/AIGateway](https://github.com/krillinai/AIGateway) | بوابة ذاتية الاستضافة لإدارة الوصول إلى النماذج والوكلاء وأدوات MCP. | A self-hosted gateway for managing access to models, agents and MCP tools. |
-| [reactive-resume](https://github.com/raidanstudio/reactive-resume) · [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | أداة لبناء سيرة ذاتية وتخصيص تصميمها مع مراعاة الخصوصية. | A privacy-focused builder for creating and customizing résumés. |
-
-</details>
-
 ### أدوات أستخدمها · Tools I use
 
 ![Python, TypeScript, Git, Docker, Cloudflare](https://skillicons.dev/icons?i=py,ts,git,docker,cloudflare&perline=5)
