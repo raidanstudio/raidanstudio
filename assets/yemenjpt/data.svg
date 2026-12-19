@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="DATA RESOURCES">
+<title>DATA RESOURCES — YemenJPT</title>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
+<path d="M13 14V86" stroke="#96C7F4" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#96C7F4" color="#96C7F4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="40" cy="17" rx="23" ry="9"/><path d="M17 17v32c0 5 10 9 23 9s23-4 23-9V17M17 33c0 5 10 9 23 9s23-4 23-9M17 25c0 5 10 9 23 9s23-4 23-9"/></g>
+<path d="M109 22v56" stroke="#303A49"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#96C7F4" font-weight="700" letter-spacing=".4">DATA RESOURCES</text>
+<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+</svg>
