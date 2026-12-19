@@ -80,7 +80,7 @@ jobs:
                   return original
               day = dt.datetime.now(dt.timezone.utc).date().isoformat()
               date_block = ("<!-- hf-stats-date:start -->\n"
-                            f'<sub>آخر تحديث للأرقام · Statistics updated: {day} (UTC) · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>\n'
+                            f'<sub>Statistics updated: {day} (UTC) · آخر تحديث للأرقام · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>\n'
                             "<!-- hf-stats-date:end -->")
               return DATE_PATTERN.sub(lambda _: date_block, updated)
           
