@@ -70,6 +70,16 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 
 12 نموذجًا ومحوّلًا منشورًا على [Hugging Face](https://huggingface.co/Yemen-JPT/models). / 12 public model and adapter repositories.
 
+**إحصاءات النماذج · Model statistics:** التحميلات خلال آخر 30 يومًا، وإجمالي التحميلات، والإعجابات من Hugging Face؛ لا تتوفر مشاهدات الصفحات عبر البيانات العامة. / 30-day downloads, all-time downloads and likes from Hugging Face; page views are not exposed in the public model metadata.
+
+<!-- hf-stats-summary:start -->
+**All 12 Hugging Face releases:** 803 downloads (30d) · 3,079 total downloads · 0 likes.
+<!-- hf-stats-summary:end -->
+
+<!-- hf-stats-date:start -->
+<sub>آخر تحديث للأرقام · Statistics updated: 2026-12-20 (UTC) · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
+<!-- hf-stats-date:end -->
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -78,13 +88,25 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 <p dir="rtl">نموذج للتحقيق الاستقصائي المتعمّق وتحليل المعلومات من المصادر المفتوحة.</p>
 <p>Investigative research and open-source information analysis.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/OSINT-Investigator">Hugging Face</a></p>
+<p><sub>Architecture: qwen3_5 · Parameters: 9.65B · Weights / files: 19.31 GB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:OSINT-Investigator:start -->
+<p><strong>Downloads (30d): 29 · Total: 252 · Likes: 0</strong></p>
+<!-- hf-stats:OSINT-Investigator:end -->
 </td>
 <td width="50%" valign="top">
 <h4>Investigator-Light-v1</h4>
-<p><code>GGUF · Text generation</code></p>
+<p><code>GGUF · Q4_K_M · Text generation</code></p>
 <p dir="rtl">إصدار أخف للتشغيل المحلي على أجهزة محدودة الموارد.</p>
 <p>Lightweight investigative model for resource-constrained local environments.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Investigator-Light-v1">Hugging Face</a></p>
+<p><sub>Architecture: qwen35 · Parameters: 8.95B · Weights / files: 5.63 GB · Context: 262,144 tokens</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Investigator-Light-v1:start -->
+<p><strong>Downloads (30d): 136 · Total: 355 · Likes: 0</strong></p>
+<!-- hf-stats:Investigator-Light-v1:end -->
 </td>
 </tr>
 <tr>
@@ -94,6 +116,12 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 <p dir="rtl">محوّل يضيف قدرات التحقيق إلى نموذج الأساس المتوافق.</p>
 <p>Adds investigative capabilities to its compatible base model.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Investigator-Adapter-v1">Hugging Face</a></p>
+<p><sub>Weights / files: 232.8 MB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Investigator-Adapter-v1:start -->
+<p><strong>Downloads (30d): 0 · Total: 0 · Likes: 0</strong></p>
+<!-- hf-stats:Investigator-Adapter-v1:end -->
 </td>
 <td width="50%" valign="top">
 <h4>Researcher-v1</h4>
@@ -101,6 +129,12 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 <p dir="rtl">للتحضير الصحفي والبحث وجمع المعلومات وتحليلها.</p>
 <p>Background research, information gathering and analysis.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Researcher-v1">Hugging Face</a> · <a href="https://ollama.com/YemenJPT/OSINT-Researcher">Ollama</a></p>
+<p><sub>Architecture: qwen3 · Parameters: 4.02B · Weights / files: 8.04 GB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-researcher-v1">tomvaillant/qwen3.5-researcher-v1</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Researcher-v1:start -->
+<p><strong>Downloads (30d): 31 · Total: 244 · Likes: 0</strong></p>
+<!-- hf-stats:Researcher-v1:end -->
 </td>
 </tr>
 <tr>
@@ -110,6 +144,12 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 <p dir="rtl">محوّل لتكييف نموذج الأساس لمهام البحث والتحليل.</p>
 <p>Adapts its base model for research and analysis tasks.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Researcher-Adapter-v1">Hugging Face</a></p>
+<p><sub>Weights / files: 132.2 MB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-researcher-v1">tomvaillant/qwen3.5-researcher-v1</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Researcher-Adapter-v1:start -->
+<p><strong>Downloads (30d): 0 · Total: 0 · Likes: 0</strong></p>
+<!-- hf-stats:Researcher-Adapter-v1:end -->
 </td>
 <td width="50%" valign="top">
 <h4>Editor-Flash-v1</h4>
@@ -117,15 +157,27 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 <p dir="rtl">للتحرير الصحفي ومراجعة وصياغة النصوص.</p>
 <p>Journalistic editing, revision and drafting support.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Editor-Flash-v1">Hugging Face</a></p>
+<p><sub>Architecture: gemma4 · Parameters: 8.0B · Weights / files: 15.99 GB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Editor-Flash-v1:start -->
+<p><strong>Downloads (30d): 12 · Total: 108 · Likes: 0</strong></p>
+<!-- hf-stats:Editor-Flash-v1:end -->
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h4>Editor-Quick-v1</h4>
-<p><code>GGUF · Text generation</code></p>
+<p><code>GGUF · Q4_K_M · Text generation</code></p>
 <p dir="rtl">إصدار خفيف للتحرير الصحفي المحلي.</p>
 <p>Compact local edition for newsroom editing.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Editor-Quick-v1">Hugging Face</a> · <a href="https://ollama.com/YemenJPT/OSINT-Editor-GGUF">Ollama</a></p>
+<p><sub>Architecture: gemma4 · Parameters: 7.52B · Weights / files: 5.34 GB · Context: 131,072 tokens</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Editor-Quick-v1:start -->
+<p><strong>Downloads (30d): 216 · Total: 464 · Likes: 0</strong></p>
+<!-- hf-stats:Editor-Quick-v1:end -->
 </td>
 <td width="50%" valign="top">
 <h4>Editor-Adapter-v1</h4>
@@ -133,38 +185,68 @@ YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration w
 <p dir="rtl">محوّل يخصص نموذج الأساس لمهام التحرير.</p>
 <p>Adapts its base model for editorial tasks.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Editor-Adapter-v1">Hugging Face</a></p>
+<p><sub>Weights / files: 169.7 MB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Editor-Adapter-v1:start -->
+<p><strong>Downloads (30d): 0 · Total: 0 · Likes: 0</strong></p>
+<!-- hf-stats:Editor-Adapter-v1:end -->
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h4>WebProcessor-v1</h4>
-<p><code>Safetensors · Text generation</code></p>
+<p><code>ONNX · Text generation</code></p>
 <p dir="rtl">لمعالجة محتوى صفحات الويب واستخلاص مادتها النصية.</p>
 <p>Website content extraction and processing.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/WebProcessor-v1">Hugging Face</a></p>
+<p><sub>Architecture: qwen3 · Weights / files: 1.90 GB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen-3.5-process-web">tomvaillant/qwen-3.5-process-web</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:WebProcessor-v1:start -->
+<p><strong>Downloads (30d): 11 · Total: 223 · Likes: 0</strong></p>
+<!-- hf-stats:WebProcessor-v1:end -->
 </td>
 <td width="50%" valign="top">
 <h4>Micro</h4>
-<p><code>Safetensors · Text generation</code></p>
+<p><code>ONNX · Text generation</code></p>
 <p dir="rtl">نموذج مخصص للمهام النصية الخفيفة والخدمات السحابية.</p>
 <p>Lightweight text tasks and cloud-service deployments.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/Micro">Hugging Face</a></p>
+<p><sub>Architecture: qwen3 · Weights / files: 1.90 GB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-microservice">tomvaillant/qwen3.5-microservice</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:Micro:start -->
+<p><strong>Downloads (30d): 9 · Total: 216 · Likes: 0</strong></p>
+<!-- hf-stats:Micro:end -->
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h4>SafeGuard</h4>
-<p><code>Safetensors · Text generation</code></p>
+<p><code>GGUF + LoRA · Text generation</code></p>
 <p dir="rtl">مساعد للسياق الصحفي في أسئلة الحماية والسلامة الرقمية.</p>
 <p>Journalist-focused digital safety assistance.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/SafeGuard">Hugging Face</a> · <a href="https://ollama.com/YemenJPT/OSINT-SafeGuard">Ollama</a></p>
+<p><sub>Architecture: gemma4 · Parameters: 7.52B · Weights / files: 6.50 GB · Context: 131,072 tokens</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/gemma4-e4b-journalist">tomvaillant/gemma4-e4b-journalist</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:SafeGuard:start -->
+<p><strong>Downloads (30d): 351 · Total: 1,106 · Likes: 0</strong></p>
+<!-- hf-stats:SafeGuard:end -->
 </td>
 <td width="50%" valign="top">
 <h4>NSFW-Guard-v1</h4>
-<p><code>Image classification</code></p>
+<p><code>Safetensors / PyTorch · Image classification</code></p>
 <p dir="rtl">لفرز الصور الحساسة قبل المراجعة البشرية.</p>
 <p>Sensitive-image screening for human editorial review.</p>
 <p><a href="https://huggingface.co/Yemen-JPT/NSFW-Guard-v1">Hugging Face</a></p>
+<p><sub>Architecture: vit · Parameters: 85.8M · Weights / files: 686.5 MB</sub></p>
+<p><sub>Declared base: <a href="https://huggingface.co/Falconsai/nsfw_image_detection">Falconsai/nsfw_image_detection</a></sub></p>
+<p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
+<!-- hf-stats:NSFW-Guard-v1:start -->
+<p><strong>Downloads (30d): 8 · Total: 111 · Likes: 0</strong></p>
+<!-- hf-stats:NSFW-Guard-v1:end -->
 </td>
 </tr>
 </table>
