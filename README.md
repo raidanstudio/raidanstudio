@@ -67,21 +67,6 @@ These descriptions summarize intended uses. LoRA adapters require a compatible b
 
 ### أدوات أستخدمها · Tools I use
 
-**الذكاء الاصطناعي وتطوير البرمجيات · AI & coding**  
-ChatGPT · OpenAI Codex · OpenCode · Gemini · Gemini CLI · GitHub Copilot CLI · Google Antigravity · Python · TypeScript · Node.js
-
-**صناعة الأفلام والإنتاج الإبداعي · Filmmaking & creative production**  
-Google Flow · Kling AI · ElevenLabs · [NodeTool](https://github.com/raidanstudio/nodetool) · [RaidanFlow](https://github.com/raidanstudio/RaidanFlow) · [OpenStory](https://github.com/raidanstudio/openstory) · DaVinci Resolve · Adobe Photoshop · Illustrator · Premiere Pro · After Effects
-
-**البحث والكتابة وإدارة المشاريع · Research, writing & project management**  
-NotebookLM · Notion · Google Drive
-
-**النماذج وتكامل الذكاء الاصطناعي · AI models & integrations**  
-Hugging Face · Ollama · Alibaba Cloud · LiteLLM · OmniRoute · MCP (Model Context Protocol)
-
-**التطوير والبنية السحابية · Development & cloud infrastructure**  
-Git · GitHub · Docker · Cloudflare · Railway · FFmpeg
-
-![Python, TypeScript, Git, Docker, Cloudflare](https://skillicons.dev/icons?i=py,ts,git,docker,cloudflare&perline=5)
+![ChatGPT, Codex, OpenCode, Gemini, Gemini CLI, GitHub Copilot, Antigravity, Google Flow (Google), Kling AI, ElevenLabs, OpenStory, DaVinci Resolve, Photoshop, Illustrator, Premiere Pro, After Effects, NotebookLM, Notion, Google Drive, Hugging Face, Ollama, Alibaba Cloud, Qwen, MCP, Python, TypeScript, Node.js, Git, GitHub, Docker, Cloudflare, Railway, FFmpeg](assets/tools-icons.svg)
 
 [مستودعاتي العامة · Public repositories](https://github.com/raidanstudio?tab=repositories)
