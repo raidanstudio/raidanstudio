@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="OSINT FRAMEWORK">
+<title>OSINT FRAMEWORK — YemenJPT</title>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
+<path d="M13 14V86" stroke="#89DDC2" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#89DDC2" color="#89DDC2" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="32" y="9" width="16" height="13" rx="2"/><rect x="9" y="45" width="16" height="13" rx="2"/><rect x="32" y="45" width="16" height="13" rx="2"/><rect x="55" y="45" width="16" height="13" rx="2"/><path d="M40 22v23M17 45V33h46v12"/></g>
+<path d="M109 22v56" stroke="#303A49"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#89DDC2" font-weight="700" letter-spacing=".4">OSINT FRAMEWORK</text>
+<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+</svg>
