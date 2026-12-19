@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="DIGITAL SAFETY">
+<title>DIGITAL SAFETY — YemenJPT</title>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
+<path d="M13 14V86" stroke="#F19DA7" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#F19DA7" color="#F19DA7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M40 10 64 19v17c0 13-11 25-24 30-13-5-24-17-24-30V19z"/><rect x="30" y="30" width="20" height="16" rx="2"/><path d="M34 30v-6a6 6 0 0 1 12 0v6M40 36v5"/></g>
+<path d="M109 22v56" stroke="#303A49"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#F19DA7" font-weight="700" letter-spacing=".4">DIGITAL SAFETY</text>
+<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+</svg>
