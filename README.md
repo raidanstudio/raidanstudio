@@ -39,7 +39,13 @@ Connecting Google Flow to AI agents via MCP for image and video generation and p
 
 ---
 
-## <img src="https://raw.githubusercontent.com/YemenJPT/YemenJPT-AI-Skills/master/assets/logo.png" width="36" alt="YemenJPT"> [YemenJPT](https://github.com/YemenJPT)
+## [YemenJPT](https://github.com/YemenJPT)
+
+<p align="center">
+  <a href="https://github.com/YemenJPT"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/yemenjpt-logo.svg" alt="YemenJPT official logo" width="90"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://ph-ye.org"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/press-house-logo.svg" alt="Press House official logo" width="165"></a>
+</p>
 
 **Co-founder & Technical Lead · مؤسس مشارك وقائد تقني**
 
@@ -47,9 +53,9 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 
 منظومة ذكاء اصطناعي للصحافة اليمنية، نطوّرها بالتعاون مع مؤسسة بيت الصحافة لدعم البحث والتحقق والتحقيقات مفتوحة المصدر والتحرير الصحفي.
 
-[![GitHub](https://img.shields.io/badge/GitHub-YemenJPT-181717?style=flat-square&logo=github)](https://github.com/YemenJPT)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models%20%26%20Datasets-FFD21E?style=flat-square&logo=huggingface)](https://huggingface.co/Yemen-JPT)
-[![Ollama](https://img.shields.io/badge/Ollama-Models-000000?style=flat-square&logo=ollama)](https://ollama.com/YemenJPT)
+[![GitHub](https://img.shields.io/badge/GitHub-YemenJPT-123D70?style=flat-square&logo=github)](https://github.com/YemenJPT)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models%20%26%20Datasets-E5BE39?style=flat-square&logo=huggingface)](https://huggingface.co/Yemen-JPT)
+[![Ollama](https://img.shields.io/badge/Ollama-Models-123D70?style=flat-square&logo=ollama)](https://ollama.com/YemenJPT)
 [Press House · بيت الصحافة](https://ph-ye.org)
 
 **[12 models & adapters](https://huggingface.co/Yemen-JPT/models) · [6 datasets](https://huggingface.co/Yemen-JPT/datasets) · [1,651 agent skills](https://github.com/YemenJPT/YemenJPT-AI-Skills)**
