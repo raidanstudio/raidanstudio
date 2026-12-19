@@ -70,6 +70,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/orchestration.svg" alt="orchestration — YemenJPT" width="330">
 <h4>Awsan · أوسان</h4>
 <p><code>Orchestration · OSINT</code></p>
 <p>Designed to coordinate workflows, route tasks to specialized modules and support digital investigations.</p>
@@ -77,6 +78,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><a href="https://ollama.com/RaidanAI/YemenJPT-Awsan">Ollama</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/document.svg" alt="document — YemenJPT" width="330">
 <h4>Eftehan · إفتهان</h4>
 <p><code>Multimodal · Document intelligence</code></p>
 <p>Multimodal document understanding, OCR and financial and visual investigative analysis.</p>
@@ -93,6 +95,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/investigation.svg" alt="investigation — YemenJPT" width="330">
 <h4>OSINT-Investigator</h4>
 <p><code>Safetensors · Text generation</code></p>
 <p>Investigative research and open-source information analysis.</p>
@@ -106,6 +109,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <!-- hf-stats:OSINT-Investigator:end -->
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/investigation.svg" alt="investigation — YemenJPT" width="330">
 <h4>Investigator-Light-v1</h4>
 <p><code>GGUF · Q4_K_M · Text generation</code></p>
 <p>Lightweight investigative model for resource-constrained local environments.</p>
@@ -121,6 +125,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/investigation.svg" alt="investigation — YemenJPT" width="330">
 <h4>Investigator-Adapter-v1</h4>
 <p><code>LoRA adapter</code></p>
 <p>Adds investigative capabilities to its compatible base model.</p>
@@ -134,6 +139,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <!-- hf-stats:Investigator-Adapter-v1:end -->
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/research.svg" alt="research — YemenJPT" width="330">
 <h4>Researcher-v1</h4>
 <p><code>Safetensors · Text generation</code></p>
 <p>Background research, information gathering and analysis.</p>
@@ -149,6 +155,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/research.svg" alt="research — YemenJPT" width="330">
 <h4>Researcher-Adapter-v1</h4>
 <p><code>LoRA adapter</code></p>
 <p>Adapts its base model for research and analysis tasks.</p>
@@ -162,6 +169,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <!-- hf-stats:Researcher-Adapter-v1:end -->
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/editorial.svg" alt="editorial — YemenJPT" width="330">
 <h4>Editor-Flash-v1</h4>
 <p><code>Safetensors · Text generation</code></p>
 <p>Journalistic editing, revision and drafting support.</p>
@@ -177,6 +185,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/editorial.svg" alt="editorial — YemenJPT" width="330">
 <h4>Editor-Quick-v1</h4>
 <p><code>GGUF · Q4_K_M · Text generation</code></p>
 <p>Compact local edition for newsroom editing.</p>
@@ -190,6 +199,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <!-- hf-stats:Editor-Quick-v1:end -->
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/editorial.svg" alt="editorial — YemenJPT" width="330">
 <h4>Editor-Adapter-v1</h4>
 <p><code>LoRA adapter</code></p>
 <p>Adapts its base model for editorial tasks.</p>
@@ -205,6 +215,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/web.svg" alt="web — YemenJPT" width="330">
 <h4>WebProcessor-v1</h4>
 <p><code>ONNX · Text generation</code></p>
 <p>Website content extraction and processing.</p>
@@ -218,6 +229,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <!-- hf-stats:WebProcessor-v1:end -->
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/micro.svg" alt="micro — YemenJPT" width="330">
 <h4>Micro</h4>
 <p><code>ONNX · Text generation</code></p>
 <p>Lightweight text tasks and cloud-service deployments.</p>
@@ -233,6 +245,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/safety.svg" alt="safety — YemenJPT" width="330">
 <h4>SafeGuard</h4>
 <p><code>GGUF + LoRA · Text generation</code></p>
 <p>Journalist-focused digital safety assistance.</p>
@@ -246,6 +259,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <!-- hf-stats:SafeGuard:end -->
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/vision.svg" alt="vision — YemenJPT" width="330">
 <h4>NSFW-Guard-v1</h4>
 <p><code>Safetensors / PyTorch · Image classification</code></p>
 <p>Sensitive-image screening for human editorial review.</p>
@@ -279,6 +293,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/data.svg" alt="data — YemenJPT" width="330">
 <h4>OSINT-ToolDB</h4>
 <p><code>Dataset / resource</code></p>
 <p>Directory of open-source investigation tools.</p>
@@ -286,6 +301,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><a href="https://huggingface.co/datasets/Yemen-JPT/OSINT-ToolDB">Hugging Face</a> · <a href="https://github.com/YemenJPT/OSINT-ToolDB">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/vision.svg" alt="vision — YemenJPT" width="330">
 <h4>OSINT-Visuals</h4>
 <p><code>Dataset / resource</code></p>
 <p>Press image resources for visual investigations.</p>
@@ -295,6 +311,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/framework.svg" alt="framework — YemenJPT" width="330">
 <h4>OSINT-Framework</h4>
 <p><code>Dataset / resource</code></p>
 <p>Structured reference to OSINT sources and tools.</p>
@@ -302,6 +319,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><a href="https://huggingface.co/datasets/Yemen-JPT/OSINT-Framework">Hugging Face</a> · <a href="https://github.com/YemenJPT/OSINT-Framework">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/mumin.svg" alt="mumin — YemenJPT" width="330">
 <h4>MuMiN-Build</h4>
 <p><code>Dataset / resource</code></p>
 <p>Resources for compiling misinformation data.</p>
@@ -311,6 +329,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/mumin.svg" alt="mumin — YemenJPT" width="330">
 <h4>MuMiN-Baseline</h4>
 <p><code>Dataset / resource</code></p>
 <p>Baseline resources for misinformation-classification benchmarks.</p>
@@ -318,6 +337,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><a href="https://huggingface.co/datasets/Yemen-JPT/MuMiN-Baseline">Hugging Face</a> · <a href="https://github.com/YemenJPT/MuMiN-Baseline">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/mumin.svg" alt="mumin — YemenJPT" width="330">
 <h4>MuMiN-Trawl</h4>
 <p><code>Dataset / resource</code></p>
 <p>Collection resources for multilingual misinformation research.</p>
