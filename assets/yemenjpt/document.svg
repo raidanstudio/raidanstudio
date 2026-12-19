@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="DOCUMENT INTELLIGENCE">
+<title>DOCUMENT INTELLIGENCE — YemenJPT</title>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
+<path d="M13 14V86" stroke="#F6C8A0" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#F6C8A0" color="#F6C8A0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h30l10 10v38H22zM52 12v10h10M31 31h22M31 40h22M31 49h14M15 28v-9h9m-9 25v9h9m45-25v-9h-9m9 25v9h-9"/></g>
+<path d="M109 22v56" stroke="#303A49"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#F6C8A0" font-weight="700" letter-spacing=".4">DOCUMENT INTELLIGENCE</text>
+<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+</svg>
