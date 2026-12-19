@@ -62,6 +62,28 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <sub>Statistics updated: 2026-12-20 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
 <!-- hf-stats-date:end -->
 
+### Model families · عائلات النماذج
+
+<p align="center">
+  <a href="https://huggingface.co/Yemen-JPT/OSINT-Investigator"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/investigation.svg" alt="Investigation — YemenJPT" width="47%"></a>
+  <a href="https://huggingface.co/Yemen-JPT/Researcher-v1"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/research.svg" alt="Research — YemenJPT" width="47%"></a>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/Yemen-JPT/Editor-Quick-v1"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/editorial.svg" alt="Editorial — YemenJPT" width="47%"></a>
+  <a href="https://huggingface.co/Yemen-JPT/SafeGuard"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/safety.svg" alt="Digital safety — YemenJPT" width="47%"></a>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/Yemen-JPT/WebProcessor-v1"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/web.svg" alt="Web processing — YemenJPT" width="47%"></a>
+  <a href="https://huggingface.co/Yemen-JPT/Micro"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/micro.svg" alt="Lightweight inference — YemenJPT" width="47%"></a>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/Yemen-JPT/NSFW-Guard-v1"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/vision.svg" alt="Visual screening — YemenJPT" width="47%"></a>
+  <a href="https://huggingface.co/Yemen-JPT/datasets"><img src="https://raw.githubusercontent.com/raidanstudio/raidanstudio/main/assets/yemenjpt/data.svg" alt="Dataset resources — YemenJPT" width="47%"></a>
+</p>
+
 <details>
 <summary><b>Models & specialized systems · النماذج والأنظمة المتخصصة</b></summary>
 
