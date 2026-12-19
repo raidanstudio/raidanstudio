@@ -6,11 +6,15 @@
 
 دخلت البرمجة إلى حياتي من باب السينما. كنت أبحث عن طريقة أجرّب بها ما أتخيّله على الشاشة، وحين لم أجد الأداة التي أحتاجها، بدأت أكتبها بنفسي.
 
+أنا أيضًا **مؤسس مشارك وقائد تقني في [YemenJPT](https://github.com/YemenJPT)**، أتولّى التخطيط التقني وتصميم الأنظمة وتطوير الأدوات والنماذج ومجموعات البيانات الموجّهة لخدمة الصحافة اليمنية.
+
 </div>
 
 I’m **Raidan Ameen**, a writer and filmmaker from Yemen. I love telling stories through film. What I love most about animation is the moment a character who’s lived in my imagination finally moves and speaks in a voice I recognize.
 
 Filmmaking led me to programming. I wanted a way to try out the shots I pictured in my head. When I couldn’t find the tool I needed, I started building it myself.
+
+I’m also **Co-founder & Technical Lead at [YemenJPT](https://github.com/YemenJPT)**, leading technical strategy, system architecture, and the development of AI tools, models, and datasets for Yemeni journalism.
 
 **[نبذة عني · Full portfolio](https://github.com/raidanstudio/RaidanAmeen)** · [LinkedIn](https://www.linkedin.com/in/raidan-ameen/) · [IMDb](https://www.imdb.com/name/nm9073821/) · [YouTube](https://www.youtube.com/@raidan-ye) · [GitHub](https://github.com/raidanstudio/)
 
@@ -20,16 +24,21 @@ Filmmaking led me to programming. I wanted a way to try out the shots I pictured
 |---|---|---|
 | [nodetool](https://github.com/raidanstudio/nodetool) · [nodetool-ai/nodetool](https://github.com/nodetool-ai/nodetool) | أعمل على تعريب الواجهة ودليل استخدام أدوات صناعة الأفلام. | I’m translating the interface and the filmmaking tools guide into Arabic in my fork of NodeTool. |
 | [RaidanFlow](https://github.com/raidanstudio/RaidanFlow) | يربط Google Flow بالمحادثة عبر MCP لإنشاء الصور وتحويلها إلى مقاطع فيديو ومتابعة النتائج. | Connects Google Flow to chat through MCP to create images, animate them and track results. |
-| [YemenJPT-AI-Skills](https://github.com/YemenJPT/YemenJPT-AI-Skills) | مكتبة مهارات تتيح لوكلاء الذكاء الاصطناعي مساعدة الصحفيين اليمنيين في مهامهم اليومية. | A library of AI agent skills for everyday reporting tasks in Yemeni newsrooms. |
-| [YemenJPT-OSINT](https://github.com/YemenJPT/YemenJPT-OSINT) | يوثّق RaidanPro، وهو نموذج مبني على Qwen3-4B لتحليل المعلومات المتاحة علنًا. | Documents RaidanPro, a Qwen3-4B derivative for analyzing publicly available information. |
 
-## YemenJPT · نماذج وبيانات للصحافة
+## YemenJPT · الذكاء الاصطناعي للصحافة · AI for journalism
 
 [GitHub](https://github.com/YemenJPT) · [Hugging Face](https://huggingface.co/Yemen-JPT/) · [Ollama](https://ollama.com/YemenJPT)
 
-تصف البطاقات التالية الاستخدام المقصود لكل إصدار. تحتاج محوّلات LoRA إلى نموذج أساس متوافق.
+نسعى في YemenJPT إلى تطوير تقنيات تستجيب لاحتياجات الصحفيين اليمنيين، من البحث والتحقيق في المصادر المفتوحة إلى التحرير ودراسة التضليل الإعلامي. تشمل أعمالنا المنشورة أدوات للصحافة، و12 نموذجًا ومحوّلًا، و6 مجموعات بيانات.
 
-These descriptions summarize intended uses. LoRA adapters require a compatible base model.
+At YemenJPT, we develop technology for the needs of Yemeni journalists, from research and open-source investigations to editing and misinformation analysis. Our published work includes journalism tools, 12 models and adapters, and 6 datasets.
+
+### الأدوات والمشاريع · Tools and projects
+
+| Project · المشروع | العربية | English |
+|---|---|---|
+| [YemenJPT-AI-Skills](https://github.com/YemenJPT/YemenJPT-AI-Skills) | مكتبة مهارات تتيح لوكلاء الذكاء الاصطناعي مساعدة الصحفيين اليمنيين في مهامهم اليومية. | A library of AI agent skills for everyday reporting tasks in Yemeni newsrooms. |
+| [YemenJPT-OSINT](https://github.com/YemenJPT/YemenJPT-OSINT) | يوثّق RaidanPro، وهو نموذج مبني على Qwen3-4B لتحليل المعلومات المتاحة علنًا. | Documents RaidanPro, a Qwen3-4B derivative for analyzing publicly available information. |
 
 <details>
 <summary><strong>النماذج والمحوّلات · Models and adapters (12)</strong></summary>
