@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="VISUAL SCREENING">
+<title>VISUAL SCREENING — YemenJPT</title>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
+<path d="M13 14V86" stroke="#D9A9F1" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#D9A9F1" color="#D9A9F1" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="16" width="54" height="40" rx="4"/><circle cx="28" cy="29" r="6"/><path d="m12 47 17-13 11 10 9-8 17 14"/><path d="M59 36 73 41v8c0 8-6 14-14 17-8-3-14-9-14-17v-8z" fill="#141A23"/><path d="m53 50 4 4 8-8"/></g>
+<path d="M109 22v56" stroke="#303A49"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#D9A9F1" font-weight="700" letter-spacing=".4">VISUAL SCREENING</text>
+<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+</svg>
