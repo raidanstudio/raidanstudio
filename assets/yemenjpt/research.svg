@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="RESEARCH">
 <title>RESEARCH — YemenJPT</title>
-<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
-<path d="M13 14V86" stroke="#91C8E5" stroke-width="3" stroke-linecap="round"/>
-<g transform="translate(21 13)" fill="none" stroke="#91C8E5" color="#91C8E5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 20c10-5 19-4 26 2v34c-7-6-16-7-26-2zM40 22c7-6 16-7 26-2v34c-10-5-19-4-26 2zM22 30l10 1m-10 9 10 1m16-10 10-1m-10 11 10-1"/><circle cx="58" cy="47" r="9" fill="#141A23"/><path d="m65 54 7 7" stroke-width="4"/></g>
-<path d="M109 22v56" stroke="#303A49"/>
-<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
-<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#91C8E5" font-weight="700" letter-spacing=".4">RESEARCH</text>
-<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#09274C" stroke="#28588C" stroke-width="2"/>
+<path d="M13 14V86" stroke="#9CCAFF" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#9CCAFF" color="#9CCAFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 20c10-5 19-4 26 2v34c-7-6-16-7-26-2zM40 22c7-6 16-7 26-2v34c-10-5-19-4-26 2zM22 30l10 1m-10 9 10 1m16-10 10-1m-10 11 10-1"/><circle cx="58" cy="47" r="9" fill="#09274C"/><path d="m65 54 7 7" stroke-width="4"/></g>
+<path d="M109 22v56" stroke="#28588C"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#B9D8F4" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#9CCAFF" font-weight="700" letter-spacing=".4">RESEARCH</text>
+<g transform="translate(362 19)" stroke="#F4CF55" fill="none" stroke-width="1.5" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 0v4m8-4v4m-8 16v4m8-4v4M0 8h4m-4 8h4m16-8h4m-4 8h4"/><circle cx="12" cy="12" r="3"/></g>
 </svg>
