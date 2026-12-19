@@ -57,14 +57,14 @@ jobs:
           def stats_block(name, metrics):
               m = validated(metrics)
               return (f"<!-- hf-stats:{name}:start -->\n"
-                      f"<p><strong>Downloads (30d): {m['downloads']:,} · Total: {m['downloadsAllTime']:,} · Likes: {m['likes']:,}</strong></p>\n"
+                      f"<p><strong>Downloads (30d): {m['downloads']:,} · Total: {m['downloadsAllTime']:,}{(' · Likes: ' + format(m['likes'], ',')) if m['likes'] else ''}</strong></p>\n"
                       f"<!-- hf-stats:{name}:end -->")
           
           def summary_block(metrics):
               totals = {f: sum(m[f] for m in metrics.values()) for f in FIELDS}
               return ("<!-- hf-stats-summary:start -->\n"
-                      f"**All 12 Hugging Face releases:** {totals['downloads']:,} downloads (30d) · {totals['downloadsAllTime']:,} total downloads · {totals['likes']:,} likes.\n"
-                      "<!-- hf-stats-summary:end -->").replace("All 12", f"All {len(metrics)}")
+                      f"**Hugging Face · 12 releases:** {totals['downloads']:,} downloads (30d) · {totals['downloadsAllTime']:,} total downloads{(' · ' + format(totals['likes'], ',') + ' likes') if totals['likes'] else ''}\n"
+                      "<!-- hf-stats-summary:end -->").replace("12 releases", f"{len(metrics)} releases")
           
           def update_readme(original, fetch=fetch_model):
               names = [match.group(1) for match in PATTERN.finditer(original)]
