@@ -16,66 +16,226 @@ Filmmaking led me to programming. I wanted a way to try out the shots I pictured
 
 I’m also **Co-founder & Technical Lead at [YemenJPT](https://github.com/YemenJPT)**, leading technical strategy, system architecture, and the development of AI tools, models, and datasets for Yemeni journalism.
 
-**[نبذة عني · Full portfolio](https://github.com/raidanstudio/RaidanAmeen)** · [LinkedIn](https://www.linkedin.com/in/raidan-ameen/) · [IMDb](https://www.imdb.com/name/nm9073821/) · [YouTube](https://www.youtube.com/@raidan-ye) · [GitHub](https://github.com/raidanstudio/)
+[LinkedIn](https://www.linkedin.com/in/raidan-ameen/) · [IMDb](https://www.imdb.com/name/nm9073821/) · [YouTube](https://www.youtube.com/@raidan-ye) · [GitHub](https://github.com/raidanstudio/)
 
 ## مشاريع مختارة · Selected projects
 
 | Project · المشروع | العربية | English |
 |---|---|---|
-| [nodetool](https://github.com/raidanstudio/nodetool) · [nodetool-ai/nodetool](https://github.com/nodetool-ai/nodetool) | أعمل على تعريب الواجهة ودليل استخدام أدوات صناعة الأفلام. | I’m translating the interface and the filmmaking tools guide into Arabic in my fork of NodeTool. |
+| <img src="https://raw.githubusercontent.com/nodetool-ai/nodetool/main/brand/nodetool-logo.svg" width="36" height="36" alt="NodeTool"> [NodeTool](https://github.com/raidanstudio/nodetool) · [nodetool-ai/nodetool](https://github.com/nodetool-ai/nodetool) | أعمل على تعريب الواجهة ودليل استخدام أدوات صناعة الأفلام. | I’m translating the interface and the filmmaking tools guide into Arabic in my fork of NodeTool. |
 | [RaidanFlow](https://github.com/raidanstudio/RaidanFlow) | يربط Google Flow بالمحادثة عبر MCP لإنشاء الصور وتحويلها إلى مقاطع فيديو ومتابعة النتائج. | Connects Google Flow to chat through MCP to create images, animate them and track results. |
 
-## YemenJPT · الذكاء الاصطناعي للصحافة · AI for journalism
+## YemenJPT · منظومة الذكاء الاصطناعي للصحافة اليمنية
 
-[GitHub](https://github.com/YemenJPT) · [Hugging Face](https://huggingface.co/Yemen-JPT/) · [Ollama](https://ollama.com/YemenJPT)
+<p align="left"><a href="https://github.com/YemenJPT"><img src="https://raw.githubusercontent.com/YemenJPT/YemenJPT-AI-Skills/master/assets/logo.png" alt="YemenJPT" width="96" height="96"></a></p>
 
-نسعى في YemenJPT إلى تطوير تقنيات تستجيب لاحتياجات الصحفيين اليمنيين، من البحث والتحقيق في المصادر المفتوحة إلى التحرير ودراسة التضليل الإعلامي. تشمل أعمالنا المنشورة أدوات للصحافة، و12 نموذجًا ومحوّلًا، و6 مجموعات بيانات.
+**Yemen Journalist Pretrained Transformer**
 
-At YemenJPT, we develop technology for the needs of Yemeni journalists, from research and open-source investigations to editing and misinformation analysis. Our published work includes journalism tools, 12 models and adapters, and 6 datasets.
+[GitHub](https://github.com/YemenJPT) · [Hugging Face](https://huggingface.co/Yemen-JPT) · [Ollama](https://ollama.com/YemenJPT) · [بيت الصحافة · Press House](https://ph-ye.org)
 
-### الأدوات والمشاريع · Tools and projects
+<div dir="rtl">
 
-| Project · المشروع | العربية | English |
-|---|---|---|
-| [YemenJPT-AI-Skills](https://github.com/YemenJPT/YemenJPT-AI-Skills) | مكتبة مهارات تتيح لوكلاء الذكاء الاصطناعي مساعدة الصحفيين اليمنيين في مهامهم اليومية. | A library of AI agent skills for everyday reporting tasks in Yemeni newsrooms. |
-| [YemenJPT-OSINT](https://github.com/YemenJPT/YemenJPT-OSINT) | يوثّق RaidanPro، وهو نموذج مبني على Qwen3-4B لتحليل المعلومات المتاحة علنًا. | Documents RaidanPro, a Qwen3-4B derivative for analyzing publicly available information. |
+YemenJPT مبادرة تقنية لدعم الصحافة اليمنية بالذكاء الاصطناعي، طوّرناها بالتعاون مع مؤسسة بيت الصحافة. هدفنا تزويد الصحفي بأدوات عملية تراعي اللغة والسياق المحلي، وتساعده في الانتقال من البحث عن المعلومات والتحقق من المصادر إلى تحليل الوثائق والبيانات والتحرير الصحفي، مع إبقاء القرار التحريري والتحقق النهائي بيد الإنسان.
 
-<details>
-<summary><strong>النماذج والمحوّلات · Models and adapters (12)</strong></summary>
+تضم المنظومة نماذج متخصصة قابلة للتشغيل محليًا أو الدمج في الخدمات، ومكتبة مهارات لوكلاء الذكاء الاصطناعي، ومجموعات بيانات وموارد لتحقيقات المصادر المفتوحة ودراسة التضليل الإعلامي.
 
-| Project · المشروع | العربية | English |
-|---|---|---|
-| [OSINT-Investigator](https://huggingface.co/Yemen-JPT/OSINT-Investigator) | يساعد الصحفي على جمع خيوط تحقيق من مصادر علنية وتحليل العلاقات بين المعلومات. | Helps reporters gather leads from public sources and investigate connections between them. |
-| [Investigator-Light-v1](https://huggingface.co/Yemen-JPT/Investigator-Light-v1) | نسخة GGUF للتحقيق الصحفي على أجهزة محدودة الموارد. | A GGUF edition for investigative work on devices with limited resources. |
-| [Investigator-Adapter-v1](https://huggingface.co/Yemen-JPT/Investigator-Adapter-v1) | محوّل LoRA لتخصيص نموذج أساس متوافق لمهام التحقيق الصحفي. | LoRA adapter for specializing a compatible base model in investigative reporting. |
-| [Researcher-v1](https://huggingface.co/Yemen-JPT/Researcher-v1) | يساعد في جمع المعلومات حول موضوع صحفي وتحليلها قبل كتابة المسودة. | Gathers and analyzes background information before a reporter starts writing. |
-| [Researcher-Adapter-v1](https://huggingface.co/Yemen-JPT/Researcher-Adapter-v1) | محوّل LoRA لتخصيص نموذج متوافق للبحث وتحليل المعلومات. | LoRA adapter for research and information analysis. |
-| [Editor-Flash-v1](https://huggingface.co/Yemen-JPT/Editor-Flash-v1) | يحرّر مسودات الأخبار ويعيد صياغة الفقرات لتصبح أوضح للقارئ. | Revises news drafts for clarity and readability. |
-| [Editor-Quick-v1](https://huggingface.co/Yemen-JPT/Editor-Quick-v1) | نسخة GGUF لتحرير الأخبار محليًا ومراجعة الصياغة بسرعة. | A GGUF edition for editing news copy locally. |
-| [Editor-Adapter-v1](https://huggingface.co/Yemen-JPT/Editor-Adapter-v1) | محوّل LoRA يضيف إلى النموذج الأساسي مهارات تحرير النصوص الصحفية. | LoRA adapter for adapting a base model to newsroom editing. |
-| [WebProcessor-v1](https://huggingface.co/Yemen-JPT/WebProcessor-v1) | يستخرج المادة النصية من صفحات الويب ويحلل محتواها لغايات البحث. | Extracts and analyzes text from web pages for research. |
-| [Micro](https://huggingface.co/Yemen-JPT/Micro) | نموذج صغير للمهام النصية الخفيفة ضمن الخدمات السحابية. | A compact model for lightweight text tasks in cloud services. |
-| [SafeGuard](https://huggingface.co/Yemen-JPT/SafeGuard) | يركّز على أسئلة السلامة الرقمية التي تواجه الصحفيين أثناء عملهم. | Addresses digital safety questions that journalists encounter in the field. |
-| [NSFW-Guard-v1](https://huggingface.co/Yemen-JPT/NSFW-Guard-v1) | يصنّف الصور الحساسة لفرزها قبل أن يراجعها فريق التحرير. | Flags potentially sensitive images for editorial review. |
+</div>
 
-</details>
+YemenJPT is an AI initiative for Yemeni journalism, developed in collaboration with Press House. It brings together specialized models, agent skills, datasets and investigation resources to support locally relevant research, verification, document and data analysis, and editorial workflows, with human judgment at the center.
 
-<details>
-<summary><strong>مجموعات البيانات · Datasets (6)</strong></summary>
+### الأنظمة المتخصصة · Specialized systems
 
-| Project · المشروع | العربية | English |
-|---|---|---|
-| [OSINT-ToolDB](https://huggingface.co/datasets/Yemen-JPT/OSINT-ToolDB) · [GitHub](https://github.com/YemenJPT/OSINT-ToolDB) | دليل لأدوات التحقيق في المصادر المفتوحة يساعد على اختيار الأداة المناسبة لسؤال البحث. | A directory for selecting open-source investigation tools by research task. |
-| [OSINT-Visuals](https://huggingface.co/datasets/Yemen-JPT/OSINT-Visuals) | مجموعة صور صحفية لدراسة الأدلة البصرية في التحقيقات. | A collection of press images for studying visual evidence. |
-| [MuMiN-Build](https://huggingface.co/datasets/Yemen-JPT/MuMiN-Build) · [GitHub](https://github.com/YemenJPT/MuMiN-Build) | بيانات مخصّصة لبناء نماذج تدرس التضليل الإعلامي. | Data for building models that study misinformation. |
-| [MuMiN-Baseline](https://huggingface.co/datasets/Yemen-JPT/MuMiN-Baseline) · [GitHub](https://github.com/YemenJPT/MuMiN-Baseline) | بيانات مرجعية لدراسة التضليل ومقارنة نتائج النماذج. | Reference data for studying misinformation and comparing model results. |
-| [MuMiN-Trawl](https://huggingface.co/datasets/Yemen-JPT/MuMiN-Trawl) · [GitHub](https://github.com/YemenJPT/MuMiN-Trawl) | بيانات مسح لرصد مواد مرتبطة بالتضليل الإعلامي. | Survey data for tracking material associated with misinformation. |
-| [OSINT-Framework](https://huggingface.co/datasets/Yemen-JPT/OSINT-Framework) · [GitHub](https://github.com/YemenJPT/OSINT-Framework) | دليل ينظّم مسارات البحث في المصادر المفتوحة بحسب نوع المعلومة المطلوبة. | A guide to research paths organized by the information sought. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>أوسان · Awsan</h4>
+<p><code>Orchestration · OSINT</code></p>
+<p dir="rtl">طبقة التنسيق التشغيلي؛ صُمّمت لتصنيف المهام وتوجيهها إلى الوحدات المتخصصة ودعم التحقيق الرقمي.</p>
+<p>Designed to coordinate workflows, route tasks to specialized modules and support digital investigations.</p>
+<p><a href="https://ollama.com/RaidanAI/YemenJPT-Awsan">Ollama</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>إفتهان · Eftehan</h4>
+<p><code>Multimodal · Document intelligence</code></p>
+<p dir="rtl">نظام متعدد الوسائط لتحليل الوثائق المصورة واستخراج النصوص ودعم التحقيقات المالية والبصرية.</p>
+<p>Multimodal document understanding, OCR and financial and visual investigative analysis.</p>
+<p><a href="https://ollama.com/RaidanAI/YemenJPT-Eftehan">Ollama</a></p>
+</td>
+</tr>
+</table>
 
-</details>
+**نشوان · Nashwan:** وحدة النصوص والتلخيص والتحرير ضمن البنية الموثقة في [أوسان](https://ollama.com/RaidanAI/YemenJPT-Awsan). لم يُدرج لها هنا إصدار مستقل منشور. The text and editorial module is documented in Awsan's architecture; no standalone release is linked here.
+
+### النماذج والمحوّلات · Models & adapters
+
+12 نموذجًا ومحوّلًا منشورًا على [Hugging Face](https://huggingface.co/Yemen-JPT/models). / 12 public model and adapter repositories.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>OSINT-Investigator</h4>
+<p><code>Safetensors · Text generation</code></p>
+<p dir="rtl">نموذج للتحقيق الاستقصائي المتعمّق وتحليل المعلومات من المصادر المفتوحة.</p>
+<p>Investigative research and open-source information analysis.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/OSINT-Investigator">Hugging Face</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Investigator-Light-v1</h4>
+<p><code>GGUF · Text generation</code></p>
+<p dir="rtl">إصدار أخف للتشغيل المحلي على أجهزة محدودة الموارد.</p>
+<p>Lightweight investigative model for resource-constrained local environments.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Investigator-Light-v1">Hugging Face</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Investigator-Adapter-v1</h4>
+<p><code>LoRA adapter</code></p>
+<p dir="rtl">محوّل يضيف قدرات التحقيق إلى نموذج الأساس المتوافق.</p>
+<p>Adds investigative capabilities to its compatible base model.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Investigator-Adapter-v1">Hugging Face</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Researcher-v1</h4>
+<p><code>Safetensors · Text generation</code></p>
+<p dir="rtl">للتحضير الصحفي والبحث وجمع المعلومات وتحليلها.</p>
+<p>Background research, information gathering and analysis.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Researcher-v1">Hugging Face</a> · <a href="https://ollama.com/YemenJPT/OSINT-Researcher">Ollama</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Researcher-Adapter-v1</h4>
+<p><code>LoRA adapter</code></p>
+<p dir="rtl">محوّل لتكييف نموذج الأساس لمهام البحث والتحليل.</p>
+<p>Adapts its base model for research and analysis tasks.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Researcher-Adapter-v1">Hugging Face</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Editor-Flash-v1</h4>
+<p><code>Safetensors · Text generation</code></p>
+<p dir="rtl">للتحرير الصحفي ومراجعة وصياغة النصوص.</p>
+<p>Journalistic editing, revision and drafting support.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Editor-Flash-v1">Hugging Face</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Editor-Quick-v1</h4>
+<p><code>GGUF · Text generation</code></p>
+<p dir="rtl">إصدار خفيف للتحرير الصحفي المحلي.</p>
+<p>Compact local edition for newsroom editing.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Editor-Quick-v1">Hugging Face</a> · <a href="https://ollama.com/YemenJPT/OSINT-Editor-GGUF">Ollama</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Editor-Adapter-v1</h4>
+<p><code>LoRA adapter</code></p>
+<p dir="rtl">محوّل يخصص نموذج الأساس لمهام التحرير.</p>
+<p>Adapts its base model for editorial tasks.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Editor-Adapter-v1">Hugging Face</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>WebProcessor-v1</h4>
+<p><code>Safetensors · Text generation</code></p>
+<p dir="rtl">لمعالجة محتوى صفحات الويب واستخلاص مادتها النصية.</p>
+<p>Website content extraction and processing.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/WebProcessor-v1">Hugging Face</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Micro</h4>
+<p><code>Safetensors · Text generation</code></p>
+<p dir="rtl">نموذج مخصص للمهام النصية الخفيفة والخدمات السحابية.</p>
+<p>Lightweight text tasks and cloud-service deployments.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/Micro">Hugging Face</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>SafeGuard</h4>
+<p><code>Safetensors · Text generation</code></p>
+<p dir="rtl">مساعد للسياق الصحفي في أسئلة الحماية والسلامة الرقمية.</p>
+<p>Journalist-focused digital safety assistance.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/SafeGuard">Hugging Face</a> · <a href="https://ollama.com/YemenJPT/OSINT-SafeGuard">Ollama</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>NSFW-Guard-v1</h4>
+<p><code>Image classification</code></p>
+<p dir="rtl">لفرز الصور الحساسة قبل المراجعة البشرية.</p>
+<p>Sensitive-image screening for human editorial review.</p>
+<p><a href="https://huggingface.co/Yemen-JPT/NSFW-Guard-v1">Hugging Face</a></p>
+</td>
+</tr>
+</table>
+
+**RaidanPro:** نموذج موثّق في [YemenJPT-OSINT](https://github.com/YemenJPT/YemenJPT-OSINT)، مبني على Qwen3-4B لأغراض تحليل المصادر المفتوحة. / A Qwen3-4B-based OSINT model documented in the project's GitHub repository.
+
+### مكتبة المهارات للوكلاء · AI agent skills
+
+**[YemenJPT AI Skills](https://github.com/YemenJPT/YemenJPT-AI-Skills)** — طبقة مهارات الوكلاء ضمن منظومة YemenJPT.
+
+تضم المكتبة المفتوحة المصدر 1,651 مهارة في 15 مجموعة، مع حزم وتعليمات تركيب لـ29 منصة. تغطي مهام البحث والتحقق والتحقيق وتحليل البيانات والعمل الميداني والتحرير والمراجعة والأرشفة، وتضم أيضًا مهارات تقنية عامة. تتضمن أداة الإدارة `yjs` ومسارات منسّقة للصحفيين.
+
+An open-source component of YemenJPT with 1,651 bilingual skills across 15 groups, installation support or instructions for 29 platforms, and the `yjs` CLI. It supports research, verification, investigation, data journalism, editing and other professional workflows, including general technical skills.
+
+### مجموعات البيانات والموارد · Datasets & resources
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>OSINT-ToolDB</h4>
+<p><code>Dataset / resource</code></p>
+<p dir="rtl">دليل أدوات البحث والتحقيق الرقمي.</p>
+<p>Directory of open-source investigation tools.</p>
+<p><a href="https://huggingface.co/datasets/Yemen-JPT/OSINT-ToolDB">Hugging Face</a> · <a href="https://github.com/YemenJPT/OSINT-ToolDB">GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>OSINT-Visuals</h4>
+<p><code>Dataset / resource</code></p>
+<p dir="rtl">مجموعة صور لدراسة الأدلة البصرية في التحقيقات.</p>
+<p>Press image resources for visual investigations.</p>
+<p><a href="https://huggingface.co/datasets/Yemen-JPT/OSINT-Visuals">Hugging Face</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>OSINT-Framework</h4>
+<p><code>Dataset / resource</code></p>
+<p dir="rtl">مرجع منظّم لمصادر وأدوات OSINT.</p>
+<p>Structured reference to OSINT sources and tools.</p>
+<p><a href="https://huggingface.co/datasets/Yemen-JPT/OSINT-Framework">Hugging Face</a> · <a href="https://github.com/YemenJPT/OSINT-Framework">GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>MuMiN-Build</h4>
+<p><code>Dataset / resource</code></p>
+<p dir="rtl">موارد لبناء بيانات التضليل الإعلامي وتصديرها.</p>
+<p>Resources for compiling misinformation data.</p>
+<p><a href="https://huggingface.co/datasets/Yemen-JPT/MuMiN-Build">Hugging Face</a> · <a href="https://github.com/YemenJPT/MuMiN-Build">GitHub</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>MuMiN-Baseline</h4>
+<p><code>Dataset / resource</code></p>
+<p dir="rtl">موارد النماذج المرجعية لتقييم مهام تصنيف التضليل.</p>
+<p>Baseline resources for misinformation-classification benchmarks.</p>
+<p><a href="https://huggingface.co/datasets/Yemen-JPT/MuMiN-Baseline">Hugging Face</a> · <a href="https://github.com/YemenJPT/MuMiN-Baseline">GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+<h4>MuMiN-Trawl</h4>
+<p><code>Dataset / resource</code></p>
+<p dir="rtl">موارد جمع وبناء بيانات التضليل متعددة اللغات.</p>
+<p>Collection resources for multilingual misinformation research.</p>
+<p><a href="https://huggingface.co/datasets/Yemen-JPT/MuMiN-Trawl">Hugging Face</a> · <a href="https://github.com/YemenJPT/MuMiN-Trawl">GitHub</a></p>
+</td>
+</tr>
+</table>
+
+تتضمن موارد البحث أعمالًا من مشاريع مفتوحة سابقة، منها [OSINT Framework](https://github.com/lockfale/osint-framework) و[MuMiN](https://mumin-dataset.github.io/). / Research resources include work from existing open projects, including OSINT Framework and MuMiN.
 
 ### أدوات أستخدمها · Tools I use
 
-![ChatGPT, Codex, OpenCode, Gemini, Gemini CLI, GitHub Copilot, Antigravity, Google Flow (Google), Kling AI, ElevenLabs, OpenStory, DaVinci Resolve, Photoshop, Illustrator, Premiere Pro, After Effects, NotebookLM, Notion, Google Drive, Hugging Face, Ollama, Alibaba Cloud, Qwen, MCP, Python, TypeScript, Node.js, Git, GitHub, Docker, Cloudflare, Railway, FFmpeg](assets/tools-icons.svg)
+![ChatGPT, Codex, OpenCode, Gemini, Gemini CLI, GitHub Copilot, Antigravity, Google Flow (Google), Kling AI, ElevenLabs, NodeTool, OpenStory, DaVinci Resolve, Photoshop, Illustrator, Premiere Pro, After Effects, NotebookLM, Notion, Google Drive, Hugging Face, Ollama, Alibaba Cloud, Qwen, MCP, Python, TypeScript, Node.js, Git, GitHub, Docker, Cloudflare, Railway, FFmpeg](assets/tools-icons.svg)
 
 [مستودعاتي العامة · Public repositories](https://github.com/raidanstudio?tab=repositories)
