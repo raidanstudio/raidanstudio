@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="MISINFORMATION DATA">
 <title>MISINFORMATION DATA — YemenJPT</title>
-<rect x="1" y="1" width="398" height="98" rx="12" fill="#141A23" stroke="#303A49" stroke-width="2"/>
-<path d="M13 14V86" stroke="#F5C984" stroke-width="3" stroke-linecap="round"/>
-<g transform="translate(21 13)" fill="none" stroke="#F5C984" color="#F5C984" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12h52v34H35l-13 13V46h-8zM23 22h33M23 30h28M23 38h16"/><circle cx="59" cy="48" r="12" fill="#141A23"/><path d="M59 41v8m0 5h.01" stroke-width="4"/></g>
-<path d="M109 22v56" stroke="#303A49"/>
-<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#AAB8C6" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
-<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#F5C984" font-weight="700" letter-spacing=".4">MISINFORMATION DATA</text>
-<g transform="translate(359 22)"><rect width="22" height="4" rx="1" fill="#CE1126"/><rect y="5" width="22" height="4" rx="1" fill="#FFFFFF"/><rect y="10" width="22" height="4" rx="1" fill="#000000"/></g>
+<rect x="1" y="1" width="398" height="98" rx="12" fill="#09274C" stroke="#28588C" stroke-width="2"/>
+<path d="M13 14V86" stroke="#F4CF55" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(21 13)" fill="none" stroke="#F4CF55" color="#F4CF55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12h52v34H35l-13 13V46h-8zM23 22h33M23 30h28M23 38h16"/><circle cx="59" cy="48" r="12" fill="#09274C"/><path d="M59 41v8m0 5h.01" stroke-width="4"/></g>
+<path d="M109 22v56" stroke="#28588C"/>
+<text x="124" y="39" font-family="Arial, sans-serif" font-size="12" fill="#B9D8F4" font-weight="600" letter-spacing="1.5">YEMENJPT</text>
+<text x="124" y="65" font-family="Arial, sans-serif" font-size="17" fill="#F4CF55" font-weight="700" letter-spacing=".4">MISINFORMATION DATA</text>
+<g transform="translate(362 19)" stroke="#F4CF55" fill="none" stroke-width="1.5" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 0v4m8-4v4m-8 16v4m8-4v4M0 8h4m-4 8h4m16-8h4m-4 8h4"/><circle cx="12" cy="12" r="3"/></g>
 </svg>
