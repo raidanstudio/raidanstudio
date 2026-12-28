@@ -61,11 +61,11 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 **[12 models & adapters](https://huggingface.co/Yemen-JPT/models) · [6 datasets](https://huggingface.co/Yemen-JPT/datasets) · [1,651 agent skills](https://github.com/YemenJPT/YemenJPT-AI-Skills)**
 
 <!-- hf-stats-summary:start -->
-**Hugging Face · 12 releases:** 1,801 downloads (30d) · 4,121 total downloads
+**Hugging Face · 12 releases:** 1,816 downloads (30d) · 4,143 total downloads
 <!-- hf-stats-summary:end -->
 
 <!-- hf-stats-date:start -->
-<sub>Statistics updated: 2026-12-27 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
+<sub>Statistics updated: 2026-12-28 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
 <!-- hf-stats-date:end -->
 
 ### Model families · عائلات النماذج
@@ -133,7 +133,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:OSINT-Investigator:start -->
-<p><strong>Downloads (30d): 99 · Total: 328</strong></p>
+<p><strong>Downloads (30d): 102 · Total: 331</strong></p>
 <!-- hf-stats:OSINT-Investigator:end -->
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Investigator-Light-v1:start -->
-<p><strong>Downloads (30d): 144 · Total: 369</strong></p>
+<p><strong>Downloads (30d): 144 · Total: 370</strong></p>
 <!-- hf-stats:Investigator-Light-v1:end -->
 </td>
 </tr>
@@ -177,7 +177,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-researcher-v1">tomvaillant/qwen3.5-researcher-v1</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Researcher-v1:start -->
-<p><strong>Downloads (30d): 112 · Total: 333</strong></p>
+<p><strong>Downloads (30d): 112 · Total: 334</strong></p>
 <!-- hf-stats:Researcher-v1:end -->
 </td>
 </tr>
@@ -207,7 +207,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Flash-v1:start -->
-<p><strong>Downloads (30d): 94 · Total: 193</strong></p>
+<p><strong>Downloads (30d): 96 · Total: 195</strong></p>
 <!-- hf-stats:Editor-Flash-v1:end -->
 </td>
 </tr>
@@ -223,7 +223,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Quick-v1:start -->
-<p><strong>Downloads (30d): 490 · Total: 739</strong></p>
+<p><strong>Downloads (30d): 495 · Total: 744</strong></p>
 <!-- hf-stats:Editor-Quick-v1:end -->
 </td>
 <td width="50%" valign="top">
@@ -283,7 +283,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/gemma4-e4b-journalist">tomvaillant/gemma4-e4b-journalist</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:SafeGuard:start -->
-<p><strong>Downloads (30d): 830 · Total: 1,594</strong></p>
+<p><strong>Downloads (30d): 835 · Total: 1,604</strong></p>
 <!-- hf-stats:SafeGuard:end -->
 </td>
 <td width="50%" valign="top">
