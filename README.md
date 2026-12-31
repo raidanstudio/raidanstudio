@@ -61,11 +61,11 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 **[12 models & adapters](https://huggingface.co/Yemen-JPT/models) · [6 datasets](https://huggingface.co/Yemen-JPT/datasets) · [1,651 agent skills](https://github.com/YemenJPT/YemenJPT-AI-Skills)**
 
 <!-- hf-stats-summary:start -->
-**Hugging Face · 12 releases:** 1,800 downloads (30d) · 4,165 total downloads
+**Hugging Face · 12 releases:** 1,808 downloads (30d) · 4,180 total downloads
 <!-- hf-stats-summary:end -->
 
 <!-- hf-stats-date:start -->
-<sub>Statistics updated: 2026-12-30 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
+<sub>Statistics updated: 2026-12-31 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/raidanstudio/raidanstudio/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
 <!-- hf-stats-date:end -->
 
 ### Model families · عائلات النماذج
@@ -133,7 +133,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:OSINT-Investigator:start -->
-<p><strong>Downloads (30d): 102 · Total: 334</strong></p>
+<p><strong>Downloads (30d): 102 · Total: 335</strong></p>
 <!-- hf-stats:OSINT-Investigator:end -->
 </td>
 <td width="50%" valign="top">
@@ -177,7 +177,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-researcher-v1">tomvaillant/qwen3.5-researcher-v1</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Researcher-v1:start -->
-<p><strong>Downloads (30d): 112 · Total: 336</strong></p>
+<p><strong>Downloads (30d): 109 · Total: 338</strong></p>
 <!-- hf-stats:Researcher-v1:end -->
 </td>
 </tr>
@@ -207,7 +207,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Flash-v1:start -->
-<p><strong>Downloads (30d): 95 · Total: 197</strong></p>
+<p><strong>Downloads (30d): 94 · Total: 197</strong></p>
 <!-- hf-stats:Editor-Flash-v1:end -->
 </td>
 </tr>
@@ -223,7 +223,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Quick-v1:start -->
-<p><strong>Downloads (30d): 493 · Total: 747</strong></p>
+<p><strong>Downloads (30d): 503 · Total: 757</strong></p>
 <!-- hf-stats:Editor-Quick-v1:end -->
 </td>
 <td width="50%" valign="top">
@@ -283,7 +283,7 @@ An AI ecosystem for Yemeni journalism, developed with Press House. I lead techni
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/gemma4-e4b-journalist">tomvaillant/gemma4-e4b-journalist</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:SafeGuard:start -->
-<p><strong>Downloads (30d): 827 · Total: 1,613</strong></p>
+<p><strong>Downloads (30d): 829 · Total: 1,615</strong></p>
 <!-- hf-stats:SafeGuard:end -->
 </td>
 <td width="50%" valign="top">
